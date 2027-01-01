@@ -24,14 +24,23 @@
 .DS_Store
 *.pem
 
-# debug
+# debug & temporary QA artifacts
+*.log
+*.tmp
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+/qa-artifacts/
+/playwright-report/
+/test-results/
 
-# env files (can opt-in for committing if needed)
+# env files (keep .env.example tracked)
 .env*
+!.env.example
+
+# private withheld assets (never commit unredacted originals)
+/private-assets/
 
 # vercel
 .vercel
